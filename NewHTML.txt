@@ -1,0 +1,51 @@
+<p><!DOCTYPE html> <html lang=&quot;en&quot;> <head> <meta charset=&quot;UTF-8&quot;> <meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;> <title>$Happy &#55357;&#56960;</title> <link href=&quot;https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap&quot; rel=&quot;stylesheet&quot;> <style>  /* Reset */  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Press Start 2P', cursive; }</p>
+
+<p> /* Animated Gradient Background */  body {  color: #fff;  overflow-x: hidden;  background: linear-gradient(270deg, #ff00cc, #3333ff, #00ffcc, #ffdd00);  background-size: 800% 800%;  animation: gradientBG 20s ease infinite;  }</p>
+
+<p> @keyframes gradientBG {  0% { background-position: 0% 50%; }  50% { background-position: 100% 50%; }  100% { background-position: 0% 50%; }  }</p>
+
+<p> header, section, footer {  text-align: center;  padding: 50px 20px;  animation: fadeIn 2s ease forwards;  }</p>
+
+<p> header h1 {  font-size: 3rem;  text-shadow: 0 0 10px #fff, 0 0 20px #ff00cc;  margin-bottom: 20px;  }</p>
+
+<p> header p {  font-size: 1.2rem;  margin-bottom: 40px;  text-shadow: 0 0 5px #fff;  }</p>
+
+<p> .buttons {  display: flex;  justify-content: center;  gap: 30px;  }</p>
+
+<p> .buttons a {  text-decoration: none;  background: #fff;  color: #000;  padding: 15px 30px;  border-radius: 10px;  font-weight: bold;  transition: all 0.3s ease;  }</p>
+
+<p> .buttons a:hover {  transform: scale(1.1);  background: #ff00cc;  color: #fff;  box-shadow: 0 0 15px #fff, 0 0 30px #ff00cc;  }</p>
+
+<p> /* Epic Face Meme Section */  .epicface-section {  display: flex;  justify-content: center;  gap: 50px;  padding: 50px 20px;  }</p>
+
+<p> .epicface-section img {  width: 200px;  height: 200px;  transition: transform 0.5s;  }</p>
+
+<p> .epicface-section img:hover {  transform: rotate(15deg) scale(1.2);  }</p>
+
+<p> .section-title {  font-size: 2rem;  margin-bottom: 30px;  text-shadow: 0 0 5px #fff;  }</p>
+
+<p> .description, .features, .roadmap {  max-width: 800px;  margin: 0 auto 50px;  font-size: 1rem;  line-height: 1.6;  text-align: left;  padding: 0 10px;  }</p>
+
+<p> .features ul, .roadmap ul {  list-style: none;  padding-left: 0;  }</p>
+
+<p> .features li, .roadmap li {  margin-bottom: 15px;  padding-left: 20px;  position: relative;  }</p>
+
+<p> .roadmap li::before {  content: '&#55357;&#56960;';  position: absolute;  left: 0;  }</p>
+
+<p> @keyframes fadeIn {  0% { opacity: 0; transform: translateY(-50px); }  100% { opacity: 1; transform: translateY(0); }  }</p>
+
+<p> footer {  font-size: 0.9rem;  background: rgba(0,0,0,0.3);  padding: 30px 20px;  } </style> </head> <body></p>
+
+<p><header>  <h1>$Happy &#55357;&#56960;</h1>  <p>The ultimate community-driven memecoin. Join early, be part of the movement, and enjoy the ride! &#55357;&#56462;</p>  <div class=&quot;buttons&quot;>  <a href=&quot;https://discord.gg/YOUR_DISCORD_LINK&quot; target=&quot;_blank&quot;>Join Discord</a>  <a href=&quot;https://t.me/YOUR_TELEGRAM_LINK&quot; target=&quot;_blank&quot;>Join Telegram</a>  </div> </header></p>
+
+<p><section class=&quot;epicface-section&quot;>  <img src=&quot;https://upload.wikimedia.org/wikipedia/commons/f/f3/Awesome_Face.svg&quot; alt=&quot;Awesome Face Meme&quot;> </section></p>
+
+<p><section class=&quot;description&quot;>  <h2 class=&quot;section-title&quot;>About $Happy</h2>  <p>$Happy is a memecoin built for the community. Our goal is to bring crypto enthusiasts together through memes, fun, and early adopter rewards. Holders get access to alpha, giveaways, and a vibrant community where everyone can participate and contribute!</p> </section></p>
+
+<p><section class=&quot;features&quot;>  <h2 class=&quot;section-title&quot;>Features</h2>  <ul>  <li>Community-first approach &#55358;&#57078;</li>  <li>Epic meme-based branding &#55357;&#56834;</li>  <li>Early adopter rewards &#55357;&#56462;</li>  <li>Active discussions on Discord &amp; Telegram &#55357;&#56492;</li>  </ul> </section></p>
+
+<p><section class=&quot;roadmap&quot;>  <h2 class=&quot;section-title&quot;>Roadmap</h2>  <ul>  <li>Now &ndash; Mid-August: Build community on X, Discord &amp; Telegram</li>  <li>Mid-August &ndash; Early September: Pre-launch hype &amp; teasers</li>  <li>Mid-September: Launch on PumpFun</li>  <li>Post-Launch: Grow community &amp; spread awareness</li>  </ul> </section></p>
+
+<p><footer>  &amp;copy; 2025 $Happy | All rights reserved </footer></p>
+
+<p></body> </html></p>
